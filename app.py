@@ -1,7 +1,7 @@
 import os
 import tempfile
 import streamlit as st
-from rag_core import build_index, answer
+from engine import build_index, answer
 
 st.set_page_config(page_title="PDF RAG", page_icon="📄")
 st.title("📄 PDF Question Answering")
